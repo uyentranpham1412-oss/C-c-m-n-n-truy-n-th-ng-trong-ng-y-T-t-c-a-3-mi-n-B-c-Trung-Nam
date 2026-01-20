@@ -1,0 +1,86 @@
+#backToTop {position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 24px;
+            cursor: pointer;
+            display: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: 0.3s;}
+#backToTop:hover {background-color: darkred;
+                  transform: scale(1.1);}
+
+.banner {background: url("img/countdown-tet-background.jpg");
+         background-size:cover;
+         padding: 10rem 5vw;
+         padding-top:10rem;
+         padding-bottom:8rem;
+         text-align: center !important; 
+         color: yellow;}
+.slogan {text-align: center; 
+         width: 100%;}
+.row {display: flex; 
+      flex-wrap: wrap; 
+      max-width: 100%; 
+      background-color: lightgrey;}
+.block_3 {flex: 0 0 auto; 
+          width: 30%; 
+          margin: 10px;}
+.footer {background-color: lightgrey; 
+         margin: 1px; 
+         padding: 10px;}
+.link {color: navy; 
+       text-align: left;}
+.cell_img {width: 50%;}
+.cell_text {width: 50%; 
+            padding-left: 5rem;}
+.center-img {display: block;
+             margin: 0 auto;}
+.menu {font-size:120%; 
+       text-decoration: none;}
+.cell {text-align: justify; 
+       padding: 1.5em;}
+body{background-color: #fff8f0; /* nền trắng ngà */
+    color: #8b0000; /* đỏ sẫm */
+    margin: 0;}
+
+ table,ol{background-color: #ffffff;
+            border: 2px solid #d32f2f;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px auto;
+            width: 95%;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);}
+
+ol>li{border: 2px solid #fbc02d;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 25px;
+      background-color: #fffdf7;
+      transition: 0.3s;}
+ol > li:hover{transform: scale(1.01);
+              box-shadow: 0 8px 16px rgba(211,47,47,0.4);}
+img {border-radius: 12px;
+     transition: 0.3s;}
+img:hover {transform: scale(1.05);
+           box-shadow: 0 6px 15px rgba(0,0,0,0.4);}
+.mouse-glow {
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle, rgba(255,215,0,0.4), rgba(255,215,0,0));
+    border-radius: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9999;}
+.mouse-glow {transition: 0.08s linear;}
+
+
+
+
+
